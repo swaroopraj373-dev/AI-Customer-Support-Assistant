@@ -160,7 +160,7 @@ AI-Customer-Support-Assistant
 
 
 
-!\[AI Customer Support Assistant](Chatbot.png)
+<img src="./Chatbot.png" alt="AI Customer Support Assistant" width="700">
 
 
 
@@ -168,7 +168,7 @@ AI-Customer-Support-Assistant
 
 
 
-!\[Chat History](Chat-history.png)
+<img src="./Chat-history.png" alt="Chat History" width="700">
 
 
 
