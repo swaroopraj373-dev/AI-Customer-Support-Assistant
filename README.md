@@ -152,6 +152,18 @@ AI-Customer-Support-Assistant
 
 
 
+\## Screenshots
+
+
+
+\### Chatbot
+
+
+
+!\[AI Customer Support Assistant](Chatbot.png)
+
+
+
 \## Database
 
 
