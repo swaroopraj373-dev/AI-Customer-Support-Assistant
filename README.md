@@ -164,6 +164,14 @@ AI-Customer-Support-Assistant
 
 
 
+\### Chat History
+
+
+
+!\[Chat History](Chat-history.png)
+
+
+
 \## Database
 
 
