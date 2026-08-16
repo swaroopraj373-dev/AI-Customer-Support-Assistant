@@ -1,0 +1,37 @@
+[
+    {
+        "intent": "greeting",
+        "keywords": ["hello", "hi", "hey"],
+        "answer": "Hello! 👋 Welcome to our customer support. How can I help you today?"
+    },
+    {
+        "intent": "password_reset",
+        "keywords": ["password", "forgot password", "reset password", "change password"],
+        "answer": "You can reset your password by selecting 'Forgot Password' on the login page and following the instructions."
+    },
+    {
+        "intent": "business_hours",
+        "keywords": ["business hours", "working hours", "opening hours", "support hours"],
+        "answer": "Our customer support team is available Monday to Friday, from 9:00 AM to 6:00 PM."
+    },
+    {
+        "intent": "contact_support",
+        "keywords": ["contact", "contact support", "customer support", "support team", "customer care"],
+        "answer": "You can contact our support team through email, phone, or the support section in your account."
+    },
+    {
+        "intent": "refund",
+        "keywords": ["refund", "refund policy", "money back", "return money"],
+        "answer": "Refund requests can be submitted within 30 days of purchase, subject to our refund policy."
+    },
+    {
+        "intent": "order_tracking",
+        "keywords": ["track order", "order tracking", "tracking number", "where is my order"],
+        "answer": "You can track your order using the tracking number provided in your order confirmation email."
+    },
+    {
+        "intent": "thanks",
+        "keywords": ["thank you", "thanks", "thank"],
+        "answer": "You're welcome! 😊 I'm happy to help."
+    }
+]
