@@ -120,27 +120,33 @@ http://127.0.0.1:5000/history
 
 AI-Customer-Support-Assistant
 
-app.py
+├── app.py
 
-chatbot.py
+├── chatbot.py
 
-database.py
+├── database.py
 
-requirements.txt
+├── requirements.txt
 
-README.md
+├── README.md
 
-.gitignore
+├── .gitignore
 
-data/faq.json
+├── data
 
-templates/index.html
+│   └── faq.json
 
-templates/history.html
+├── templates
 
-static/style.css
+│   ├── index.html
 
-static/script.js
+│   └── history.html
+
+└── static
+
+&#x20;   ├── style.css
+
+&#x20;   └── script.js
 
 ```
 
